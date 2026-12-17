@@ -1,0 +1,4 @@
+# Keep local secrets and environment overrides out of version control.
+.env
+.env.*
+!.env.example
